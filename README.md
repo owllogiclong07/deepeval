@@ -62,3 +62,4 @@ Write down the first rubric for every metric before touching the code. A `GEval`
 Deepeval is an open source Python library by Confident AI. Python, pytest, and OpenAI or similar providers mentioned are trademarks of their respective owners. Behavior of specific metrics depends on the installed version and configured judge model.
 
 <!-- m:16f6a0e6ee -->
+
